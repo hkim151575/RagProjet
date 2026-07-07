@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Base vectorielle persistée (régénérable, ne pas versionner)
+chroma_db/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# OS
+.DS_Store
